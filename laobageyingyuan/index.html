@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老八哥影院电视剧大全_热门剧集在线观看_国产剧韩剧美剧全收录</title>
+<meta name="description" content="老八哥影院电视剧大全聚合国产剧、港剧、韩剧、美剧与短剧资源，提供剧集分类筛选、剧情简介、片单推荐与追剧日历，帮你快速找到想看的电视剧。">
+<meta name="keywords" content="老八哥影院,电视剧大全,电视剧在线观看,国产剧,韩剧,美剧,短剧,追剧日历">
+<meta name="author" content="老八哥影院">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2230;
+  --ink-soft:#4a5568;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --brand:#2563eb;
+  --brand-deep:#1a3f9e;
+  --accent:#f59e0b;
+  --accent-soft:#fde68a;
+  --line:#dde3ee;
+  --shadow:0 8px 24px rgba(27,34,48,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{padding-left:1.2em;margin:.5em 0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,2.7rem);}
+h2{font-size:clamp(1.35rem,1.05rem + 1.2vw,1.9rem);}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.28rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.btn{
+  display:inline-block;padding:.6em 1.35em;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;transition:.25s ease;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 18px rgba(37,99,235,.32);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);background:#eef3ff;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#7c3aed);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:800;letter-spacing:-.5px;
+}
+.nav-toggle{
+  display:none;width:44px;height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;
+  cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink-soft);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45em .85em;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef3ff;color:var(--brand-deep);}
+.main-nav a.is-active{background:var(--brand);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(245,158,11,.35),transparent 60%),
+    linear-gradient(135deg,#132a63 0%,#2563eb 55%,#4f46e5 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1400&q=60") center/cover no-repeat;
+  opacity:.16;mix-blend-mode:luminosity;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;}
+.hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.18);}
+.hero .lead{color:#e6edff;font-size:clamp(1rem,.92rem + .4vw,1.12rem);max-width:56ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;}
+.tag{
+  display:inline-block;padding:.28em .85em;border-radius:999px;font-size:.82rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;border-color:#fff;}
+.hero-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:18px;
+  padding:1.1rem 1.2rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1.02rem;color:#fff;margin-bottom:.5rem;letter-spacing:.5px;}
+.hero-panel ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.hero-panel li{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;color:#e8eeff;}
+.hero-panel li b{color:var(--accent-soft);white-space:nowrap;}
+
+/* ===== Stats ===== */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.4rem,1rem + 1.6vw,2.1rem);color:var(--brand-deep);letter-spacing:.5px;}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.8rem;margin-bottom:1.6rem;}
+.section-head p{color:var(--ink-soft);max-width:62ch;margin:0;font-size:.95rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.35rem;
+}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+
+/* ===== Filter bar ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42em 1em;border-radius:999px;
+  cursor:pointer;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(37,99,235,.26);}
+.search-box{display:flex;gap:.4rem;margin-left:auto;}
+.search-box input{
+  padding:.5em .95em;border:1px solid var(--line);border-radius:999px;font-size:.9rem;min-width:12rem;font-family:inherit;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(37,99,235,.16);}
+.search-box button{padding:.5em 1.1em;border-radius:999px;border:none;background:var(--brand-deep);color:#fff;cursor:pointer;font-weight:600;font-size:.88rem;}
+.search-box button:hover{background:var(--brand);}
+
+/* ===== Cards ===== */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d2f5;}
+.card-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8eefb;}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,34,48,.78);color:#fff;font-size:.74rem;
+  padding:.18em .7em;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+.card-score{
+  position:absolute;bottom:.7rem;right:.7rem;background:var(--accent);color:#3a2500;font-size:.78rem;
+  font-weight:800;padding:.12em .6em;border-radius:8px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;gap:.45rem;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.35rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32em .8em;font-size:.82rem;
+  cursor:pointer;display:inline-flex;align-items:center;gap:.35em;color:var(--ink-soft);font-weight:600;
+  transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#f2f6ff;}
+.act[aria-pressed="true"]{background:#eef3ff;border-color:var(--brand);color:var(--brand-deep);}
+.act.fav[aria-pressed="true"]{background:#fff5e6;border-color:var(--accent);color:#a35c00;}
+.act .ico{font-size:.95em;line-height:1;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfcff;
+}
+
+/* ===== Feature / editorial ===== */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.two-col figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#dce6fb;}
+.two-col figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.steps{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem;}
+.steps li{display:flex;gap:.85rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;}
+.steps .num{
+  flex:0 0 30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.86rem;
+}
+.steps strong{display:block;font-size:.97rem;}
+.steps span{font-size:.88rem;color:var(--ink-soft);}
+
+/* ===== Timeline / calendar ===== */
+.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.15rem;
+  transition:.25s;
+}
+.tl-item:hover{border-left-color:var(--accent);transform:translateX(4px);box-shadow:var(--shadow);}
+.tl-item time{display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.5px;margin-bottom:.25rem;}
+.tl-item h3{font-size:1rem;margin:0 0 .3rem;}
+.tl-item p{font-size:.88rem;color:var(--ink-soft);margin:0;}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.7rem;max-width:900px;margin-inline:auto;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq button{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq button:hover{color:var(--brand-deep);background:#f7f9ff;}
+.faq button .plus{color:var(--brand);font-size:1.1rem;transition:.25s;flex:0 0 auto;}
+.faq button[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .32s ease;padding-inline:1.15rem;}
+.faq .panel p{font-size:.92rem;color:var(--ink-soft);padding-bottom:1rem;margin:0;}
+
+/* ===== CTA ===== */
+.cta-band{
+  background:linear-gradient(135deg,#1a3f9e,#4f46e5);color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.4rem;align-items:center;overflow:hidden;position:relative;
+}
+.cta-band::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,158,11,.5),transparent 70%);right:-90px;top:-120px;
+}
+.cta-band h2{color:#fff;position:relative;z-index:1;}
+.cta-band p{color:#dfe7ff;position:relative;z-index:1;margin-bottom:1.2rem;}
+.cta-band .btn-primary{background:var(--accent);color:#3a2500;position:relative;z-index:1;}
+.cta-band .btn-primary:hover{background:#ffb52e;}
+.cta-side{position:relative;z-index:1;display:grid;gap:.6rem;}
+.cta-side div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:.65rem .9rem;font-size:.88rem;}
+
+/* ===== Footer ===== */
+.site-footer{background:#131b2e;color:#b9c4dc;padding:3rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.88rem;line-height:1.8;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8593b3;
+}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(37,99,235,.36);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;z-index:70;
+}
+.to-top.is-visible{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:rgba(27,34,48,.94);color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;visibility:hidden;transition:.3s;z-index:90;
+  box-shadow:0 12px 26px rgba(0,0,0,.24);
+}
+.toast.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== Modal ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,24,39,.62);display:grid;place-items:center;padding:1rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:100;
+}
+.modal-mask.is-open{opacity:1;visibility:visible;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,100%);box-shadow:0 24px 60px rgba(0,0,0,.32);
+  transform:translateY(14px);transition:.28s;
+}
+.modal-mask.is-open .modal{transform:translateY(0);}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .two-col{grid-template-columns:1fr;}
+  .two-col figure{order:-1;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(27,34,48,.12);max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.is-open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.6rem 5vw 1rem;gap:.15rem;}
+  .main-nav a{padding:.7em .9em;border-radius:10px;}
+  .card-grid{grid-template-columns:1fr;}
+  .timeline{grid-template-columns:1fr;}
+  .search-box{width:100%;margin-left:0;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding-top:2rem;}
+  .to-top{right:.9rem;bottom:1rem;width:44px;height:44px;}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .btn{padding:.55em 1.1em;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="老八哥影院首页">
+      <span class="mark" aria-hidden="true">88</span>
+      <span>老八哥影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#library">电视剧大全</a></li>
+        <li><a href="#weekly">本周热播</a></li>
+        <li><a href="#calendar">追剧日历</a></li>
+        <li><a href="#guide">选剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#fde68a">电视剧大全 · 分类归档</span>
+        <h1>老八哥影院电视剧大全</h1>
+        <p class="lead">从国产年代剧到都市情感剧，从港式警匪剧到韩剧、美剧与竖屏短剧，老八哥影院电视剧大全把分散在各处的剧集信息整理成可以直接检索的档案库。你可以按题材、地区、年份筛选，也可以先看剧情简介、更新集数与口碑评分，再决定今晚把哪一部加入待看清单。</p>
+        <div class="hero-tags">
+          <span class="tag">国产剧</span>
+          <span class="tag">港剧 · 台剧</span>
+          <span class="tag">韩剧</span>
+          <span class="tag">美剧 · 英剧</span>
+          <span class="tag">短剧</span>
+          <span class="tag">悬疑 / 情感 / 年代</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入剧集库</a>
+          <a class="btn btn-ghost" href="#calendar">查看追剧日历</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="今日剧集速报">
+        <h2>今日剧集速报</h2>
+        <ul>
+          <li><b>更新</b><span>年代群像剧《江岸长街》第 24 集上线，主线进入家族分产段落。</span></li>
+          <li><b>新播</b><span>都市情感剧《余温》首播，双女主设定引发讨论。</span></li>
+          <li><b>完结</b><span>悬疑剧《七号档案室》迎来季终，伏笔回收完整。</span></li>
+          <li><b>评分</b><span>《雪线以上》口碑升至 8.9 分，成为本季度纪录片式剧情片代表作。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="剧集库规模数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>12,600+</b><span>已归档电视剧条目</span></div>
+      <div class="stat"><b>68</b><span>细分题材标签</span></div>
+      <div class="stat"><b>每日 9:00</b><span>更新追剧日历</span></div>
+      <div class="stat"><b>4.8 / 5</b><span>用户检索满意度</span></div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">剧集库</span>
+          <h2>老八哥影院电视剧大全 · 分类速览</h2>
+          <p>下面是电视剧大全中当前热度最高的十部条目。点击标签可以快速过滤地区与题材，在搜索框输入剧名、导演或关键词即可即时匹配。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="剧集筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="国产">国产剧</button>
+        <button class="chip" data-filter="韩剧">韩剧</button>
+        <button class="chip" data-filter="美剧">美剧</button>
+        <button class="chip" data-filter="短剧">短剧</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索剧集</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名 / 导演 / 题材">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="国产 悬疑" data-name="七号档案室">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=60" alt="悬疑剧《七号档案室》剧照，昏暗的档案柜走廊场景" loading="lazy">
+            <span class="card-badge">国产 · 悬疑</span>
+            <span class="card-score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>七号档案室</h3>
+            <div class="card-meta"><span>2026</span><span>全 32 集</span><span>双男主</span></div>
+            <p>以一座即将搬迁的旧档案馆为线索核心，两位调查员逐层揭开被归档的旧案。剧本节奏克制，推理链条完整，是今年国产悬疑剧里讨论度最高的一部。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">1284</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="国产 年代" data-name="江岸长街">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="年代剧《江岸长街》剧照，老街与电影放映机的暖色画面" loading="lazy">
+            <span class="card-badge">国产 · 年代</span>
+            <span class="card-score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>江岸长街</h3>
+            <div class="card-meta"><span>2026</span><span>更新至 24 集</span><span>群像</span></div>
+            <p>一条沿江老街三代人的命运起伏，从供销社到夜市摊，从分产到重组。烟火气与时代感并存，适合喜欢慢节奏群像戏的观众。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">962</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 职场" data-name="余温">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="韩剧《余温》剧照，城市夜景中的两人背影" loading="lazy">
+            <span class="card-badge">韩剧 · 职场</span>
+            <span class="card-score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>余温</h3>
+            <div class="card-meta"><span>2026</span><span>全 16 集</span><span>双女主</span></div>
+            <p>两家广告公司的竞标对垒，两个互为镜像的女性在职场与私生活里彼此照见。台词锋利，人物动机清晰，是本季韩剧口碑黑马。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">1755</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美剧 科幻" data-name="雪线以上">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="美剧《雪线以上》剧照，雪原上孤独的研究站" loading="lazy">
+            <span class="card-badge">美剧 · 科幻</span>
+            <span class="card-score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线以上</h3>
+            <div class="card-meta"><span>2026</span><span>第一季 10 集</span><span>慢科幻</span></div>
+            <p>极地研究站遭遇通讯中断，六名成员必须在物资与信任之间做选择。以近乎纪实的镜头语言讲述科幻设定，情感密度高。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">2087</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短剧 情感" data-name="三分钟心动">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=60" alt="短剧《三分钟心动》剧照，手机竖屏拍摄的街头场景" loading="lazy">
+            <span class="card-badge">短剧 · 情感</span>
+            <span class="card-score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟心动</h3>
+            <div class="card-meta"><span>2026</span><span>80 集竖屏</span><span>轻喜剧</span></div>
+            <p>每集三分钟、单场景推进的竖屏短剧，讲一次误打误撞的合租关系。适合通勤碎片时间观看，老八哥影院短剧频道长期连载。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">1436</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="国产 都市" data-name="夜班便利店">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="都市剧《夜班便利店》剧照，深夜便利店灯箱与街道" loading="lazy">
+            <span class="card-badge">国产 · 都市</span>
+            <span class="card-score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班便利店</h3>
+            <div class="card-meta"><span>2025</span><span>全 28 集</span><span>单元剧</span></div>
+            <p>一家二十四小时便利店，十二位深夜来客。把城市里说不出口的疲惫放进路灯下的透明店里，是都市单元剧的一次温和尝试。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">873</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="韩剧 悬疑" data-name="第九个证人">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="韩剧《第九个证人》剧照，胶片与法庭场景" loading="lazy">
+            <span class="card-badge">韩剧 · 悬疑</span>
+            <span class="card-score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>第九个证人</h3>
+            <div class="card-meta"><span>2025</span><span>全 14 集</span><span>法庭</span></div>
+            <p>一起旧案在八名证人的陈述里始终自洽，直到第九个人出现。剧集把大量篇幅放在证词细节的比对，推理观众的参与感很强。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">1102</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美剧 喜剧" data-name="室友公约">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=60" alt="美剧《室友公约》剧照，明亮的公寓客厅场景" loading="lazy">
+            <span class="card-badge">美剧 · 喜剧</span>
+            <span class="card-score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>室友公约</h3>
+            <div class="card-meta"><span>2025</span><span>第二季 12 集</span><span>情景</span></div>
+            <p>四个人、一间合租房、一份被反复修改的公约。用轻喜剧包装城市青年的居住焦虑，笑点密集，单集时长友好。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">701</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="国产 古装" data-name="青瓷引">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=60" alt="古装剧《青瓷引》剧照，展柜中的青瓷器物" loading="lazy">
+            <span class="card-badge">国产 · 古装</span>
+            <span class="card-score">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>青瓷引</h3>
+            <div class="card-meta"><span>2025</span><span>全 40 集</span><span>工艺题材</span></div>
+            <p>以窑口技艺传承为主线，把器物制作、师徒关系与地方商贸织在一起。画面用料考究，是今年少见的工艺题材古装剧。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">658</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="短剧 悬疑" data-name="最后一通电话">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=60" alt="短剧《最后一通电话》剧照，深夜亮屏的手机" loading="lazy">
+            <span class="card-badge">短剧 · 悬疑</span>
+            <span class="card-score">8.0</span>
+          </div>
+          <div class="card-body">
+            <h3>最后一通电话</h3>
+            <div class="card-meta"><span>2025</span><span>60 集竖屏</span><span>反转</span></div>
+            <p>一通打不出去的深夜来电，牵出三段平行时间线。短剧版式但不牺牲逻辑，每五集一次反转，追起来不费脑又不失推理快感。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♥</span><span class="count">529</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span><span class="label">收藏</span></button>
+              <button class="act copy" type="button"><span class="ico" aria-hidden="true">⧉</span><span class="label">复制</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的剧集，试着换一个关键词，或切换到“全部”分类重新浏览老八哥影院电视剧大全。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="weekly" class="alt-bg">
+    <div class="wrap two-col">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=60" alt="观众在客厅中通过屏幕观看电视剧的场景" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">本周热播解析</span>
+        <h2>为什么这些剧值得先看？</h2>
+        <p>老八哥影院电视剧大全的编辑组每周从新增条目里挑出四到六部，按“信息完整度、剧情推进节奏、口碑变化”三项给出解析。列表页只提供结论，这里补上理由，方便你在几十部同时更新的剧集里做减法。</p>
+        <ol class="steps">
+          <li><span class="num">1</span><div><strong>《七号档案室》——更新到第 32 集，节奏最稳</strong><span>每条线索都有回收，没有为了延长集数而注水。适合一次看完，也适合按天追更新。</span></div></li>
+          <li><span class="num">2</span><div><strong>《余温》——16 集完结，无烂尾风险</strong><span>短剧集长度、职场题材、双女主对垒，追完只需四个晚上，适合周末整段观看。</span></div></li>
+          <li><span class="num">3</span><div><strong>《雪线以上》——慢科幻，需要完整场域</strong><span>建议在安静环境下连续观看两集以上，人物关系的铺垫在前三集，之后进入高压状态。</span></div></li>
+          <li><span class="num">4</span><div><strong>《三分钟心动》——通勤友好型短剧</strong><span>单集三分钟，竖屏构图，随时可停。老八哥影院把短剧单独归类，不必在长剧里翻找。</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">追剧日历</span>
+          <h2>2026 年 12 月 · 更新与排播安排</h2>
+          <p>老八哥影院电视剧大全的追剧日历会提前标注每部剧的更新日与完结节点，避免反复刷新却发现当天没有更新。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-03">12 月 3 日 · 周四</time>
+          <h3>《江岸长街》更新第 25 集</h3>
+          <p>家族分产主线推进，江岸老街的铺面归属成为新一轮冲突的起点。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-04">12 月 4 日 · 周五</time>
+          <h3>《余温》上线幕后特辑</h3>
+          <p>主创访谈拆解两场关键竞标戏的拍摄调度，补充角色前期设定。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-06">12 月 6 日 · 周日</time>
+          <h3>《七号档案室》季终特别篇</h3>
+          <p>档案室的搬迁计划落地，两位主角的去向留白处理，为下一季埋线。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-09">12 月 9 日 · 周三</time>
+          <h3>《第九个证人》第 14 集收官</h3>
+          <p>九份证词全部对齐，观众可以回看前十三集的细节做完整复盘。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-12">12 月 12 日 · 周六</time>
+          <h3>短剧频道上新《三分钟心动》第二季</h3>
+          <p>保留竖屏形式与单场景结构，新一季加入合租公约修订的连续线索。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-18">12 月 18 日 · 周五</time>
+          <h3>《雪线以上》第二季开播</h3>
+          <p>研究站补给线恢复，六人之外新增一位外部联络员，格局随之改变。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">选剧指南</span>
+          <h2>在老八哥影院电视剧大全里，怎么挑出适合自己的那一部</h2>
+          <p>电视剧大全的价值不在于条目数量，而在于能不能在三十秒内把“今天看什么”这个问题收敛成一个确定答案。下面这三步是我们最常用的筛选顺序。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div>
+          <h3>第一步：先按可支配时间筛集数</h3>
+          <p>如果你只有周末两个晚上，优先看 12 到 16 集的短剧集作品，例如韩剧《余温》或美剧《室友公约》的当前季；如果你打算长期追，再考虑 40 集左右的古装或年代群像，《江岸长街》与《青瓷引》都适合按更新节奏慢慢看。老八哥影院在列表里直接标注了集数，不用点进去猜。</p>
+          <h3>第二步：按题材与地区做二次过滤</h3>
+          <p>国产剧在年代、都市、悬疑三条线上产出最稳定；韩剧擅长职场与法庭题材，节奏紧凑，单季完结；美剧则更常把科幻、喜剧做成多季延续的系列；短剧的好处是每集独立、随时中断。电视剧大全的标签体系覆盖 68 个细分题材，地区与题材可以叠加使用。</p>
+          <h3>第三步：看口碑变化，而不是只看首播分数</h3>
+          <p>有些剧开播评分并不突出，但更新过半后一路走高，《雪线以上》就是典型；相反，某些高开作品在第十集之后出现结构性松散。老八哥影院的条目会记录评分变化轨迹，配合剧情简介一起看，判断会更准确。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=900&q=60" alt="观众在沙发上用平板挑选电视剧的情景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把下一部要看的剧，留在老八哥影院</h2>
+          <p>电视剧大全每天上午 9:00 完成更新，热播榜单、追剧日历与短剧专区同步刷新。收藏功能会让你在下次打开时直接看到待看清单，不必再从头翻找。</p>
+          <a class="btn btn-primary" href="#library">回到剧集库</a>
+        </div>
+        <div class="cta-side" aria-label="功能介绍">
+          <div>★ 收藏与待看清单，跨栏目保留</div>
+          <div>★ 标签叠加筛选，地区与题材并行</div>
+          <div>★ 追剧日历提前标注更新与完结</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2>关于老八哥影院电视剧大全的常见疑问</h2>
+          <p>以下问题来自用户反馈中出现频率最高的几个，展开即可查看答案。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">电视剧大全是按什么顺序排列的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="panel"><p>默认按综合热度排序，综合了更新频率、评分变化与检索量三项指标。你也可以通过标签切换地区与题材，列表会即时重新排列；使用搜索框时，则以匹配度和关键词所在位置为准。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">短剧和常规电视剧为什么分开归类？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="panel"><p>短剧单集时长短、竖屏构图、更新频次高，观看习惯与常规剧集差异明显。老八哥影院把短剧独立成标签，方便你在通勤、排队这类碎片场景里快速找到合适的条目。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">评分是怎么计算的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="panel"><p>评分为十分制，由用户打分、编辑复核与口碑稳定性三个维度合成。新上线的剧集在更新满五集后才显示正式评分，避免前几集样本不足造成偏差。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">收藏和点赞有什么区别？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="panel"><p>点赞是对当前条目的即时认可，会体现在热度统计里；收藏则是把这部剧加入待看清单，便于下次直接从收藏区进入，两者可以同时使用。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">追剧日历会随时更新吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="panel"><p>会。排播调整、临时加更或延期的情况每天上午同步一次。若某部剧出现档期变化，日历条目会先标注待定，等排播确认后再补上具体日期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>老八哥影院</h3>
+        <p>老八哥影院电视剧大全以剧集档案与追剧日历为核心，覆盖国产剧、港台剧、韩剧、美剧与竖屏短剧。所有条目都经过内容整理与评分复核，帮助观众在碎片与整段时间里都能找到合心意的电视剧。</p>
+      </div>
+      <div>
+        <h3>剧集分类</h3>
+        <ul>
+          <li><a href="#library">国产剧频道</a></li>
+          <li><a href="#library">韩剧频道</a></li>
+          <li><a href="#library">美剧频道</a></li>
+          <li><a href="#library">短剧专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容服务</h3>
+        <ul>
+          <li><a href="#weekly">本周热播解析</a></li>
+          <li><a href="#calendar">追剧日历</a></li>
+          <li><a href="#guide">选剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#top">返回页首</a></li>
+          <li><a href="#library">剧集检索</a></li>
+          <li><a href="#faq">评分说明</a></li>
+          <li><a href="#weekly">编辑推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老八哥影院 · 电视剧大全</span>
+      <span>资料更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">已复制剧集链接</h3>
+    <p id="modalText">该剧集的分类页地址已复制到剪贴板，你可以分享给同样在追剧的朋友，一起到老八哥影院电视剧大全里查看剧情简介与更新情况。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "老八哥影院电视剧大全",
+      "url": "https://www.laobage-cinema.example/",
+      "description": "老八哥影院电视剧大全聚合国产剧、港剧、韩剧、美剧与短剧资源，提供分类筛选、剧情简介、片单推荐与追剧日历。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.laobage-cinema.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "老八哥影院",
+      "url": "https://www.laobage-cinema.example/",
+      "logo": "https://www.laobage-cinema.example/logo.png",
+      "foundingDate": "2019",
+      "description": "老八哥影院是一个剧集档案与选剧服务站点，主推电视剧大全分类检索与追剧日历。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "电视剧大全是按什么顺序排列的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "默认按综合热度排序，综合了更新频率、评分变化与检索量三项指标，也可以通过标签与搜索即时重新排序。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "评分是怎么计算的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "评分为十分制，由用户打分、编辑复核与口碑稳定性三个维度合成，更新满五集后显示正式评分。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "追剧日历会随时更新吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会。排播调整与临时加更每天上午同步一次，档期变化会先行标注待定。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function () {
+    var open = navToggle.getAttribute("aria-expanded") === "true";
+    navToggle.setAttribute("aria-expanded", String(!open));
+    mainNav.classList.toggle("is-open", !open);
+  });
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      navToggle.setAttribute("aria-expanded", "false");
+      mainNav.classList.remove("is-open");
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll("a"));
+  var sections = navLinks.map(function (a) {
+    var id = a.getAttribute("href");
+    return id && id.charAt(0) === "#" ? document.querySelector(id) : null;
+  });
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var idx = sections.indexOf(entry.target);
+          if (idx > -1) {
+            navLinks.forEach(function (l) { l.classList.remove("is-active"); });
+            navLinks[idx].classList.add("is-active");
+          }
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sections.forEach(function (s) { if (s) io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("is-visible");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toast.classList.remove("is-visible");
+    }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var emptyTip = document.getElementById("emptyTip");
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var activeFilter = "all";
+
+  function applyFilter() {
+    var keyword = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute("data-tags") || "";
+      var name = (card.getAttribute("data-name") || "").toLowerCase();
+      var text = (card.textContent || "").toLowerCase();
+      var tagOk = activeFilter === "all" || tags.indexOf(activeFilter) > -1;
+      var kwOk = keyword === "" || name.indexOf(keyword) > -1 || text.indexOf(keyword) > -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? "" : "none";
+      if (visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.classList.remove("is-active"); });
+      chip.classList.add("is-active");
+      activeFilter = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener("click", function () {
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if (kw) showToast("已按“" + kw + "”筛选电视剧条目");
+  });
+  searchInput.addEventListener("input", function () {
+    applyFilter();
+  });
+  searchInput.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      applyFilter();
+    }
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  cards.forEach(function (card) {
+    var likeBtn = card.querySelector(".like");
+    var favBtn = card.querySelector(".fav");
+    var copyBtn = card.querySelector(".copy");
+
+    if (likeBtn) {
+      likeBtn.addEventListener("click", function () {
+        var pressed = likeBtn.getAttribute("aria-pressed") === "true";
+        var countEl = likeBtn.querySelector(".count");
+        var n = parseInt(countEl.textContent, 10) || 0;
+        countEl.textContent = pressed ? String(n - 1) : String(n + 1);
+        likeBtn.setAttribute("aria-pressed", String(!pressed));
+        showToast(pressed ? "已取消点赞" : "已为《" + card.getAttribute("data-name") + "》点赞");
+      });
+    }
+
+    if (favBtn) {
+      favBtn.addEventListener("click", function () {
+        var pressed = favBtn.getAttribute("aria-pressed") === "true";
+        favBtn.setAttribute("aria-pressed", String(!pressed));
+        var label = favBtn.querySelector(".label");
+        var ico = favBtn.querySelector(".ico");
+        if (label) label.textContent = pressed ? "收藏" : "已收藏";
+        if (ico) ico.textContent = pressed ? "☆" : "★";
+        showToast(pressed ? "已从待看清单移除" : "已加入待看清单");
+      });
+    }
+
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        var name = card.getAttribute("data-name");
+        var link = location.origin + location.pathname + "#library";
+        var done = function () {
+          showToast("《" + name + "》链接已复制");
+          openModal("已复制剧集链接", "《" + name + "》在老八哥影院电视剧大全中的检索页地址已复制到剪贴板，可以直接分享给追剧的朋友。");
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(link).then(done).catch(function () {
+            fallbackCopy(link);
+            done();
+          });
+        } else {
+          fallbackCopy(link);
+          done();
+        }
+      });
+    }
+  });
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (err) {}
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById("modalMask");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalText = document.getElementById("modalText");
+  var modalClose = document.getElementById("modalClose");
+
+  function openModal(title, text) {
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add("is-open");
+    modalClose.focus();
+  }
+  function closeModal() {
+    modalMask.classList.remove("is-open");
+  }
+  modalClose.addEventListener("click", closeModal);
+  modalMask.addEventListener("click", function (e) {
+    if (e.target === modalMask) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modalMask.classList.contains("is-open")) closeModal();
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqButtons = Array.prototype.slice.call(document.querySelectorAll(".faq button"));
+  faqButtons.forEach(function (btn) {
+    var panel = btn.nextElementSibling;
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      faqButtons.forEach(function (other) {
+        if (other !== btn) {
+          other.setAttribute("aria-expanded", "false");
+          other.nextElementSibling.style.maxHeight = "0px";
+        }
+      });
+      btn.setAttribute("aria-expanded", String(!expanded));
+      panel.style.maxHeight = expanded ? "0px" : panel.scrollHeight + "px";
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  var ticking = false;
+  function onScroll() {
+    var show = window.scrollY > 480;
+    toTop.classList.toggle("is-visible", show);
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) {
+      window.requestAnimationFrame(onScroll);
+      ticking = true;
+    }
+  });
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* 初始化 */
+  applyFilter();
+  onScroll();
+})();
+</script>
+</body>
+  </html>
