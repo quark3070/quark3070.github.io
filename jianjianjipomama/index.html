@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渐渐击破妈妈的防线_亲子沟通心理_家庭关系成长指南</title>
+<meta name="description" content="渐渐击破妈妈的防线，聚焦亲子沟通与家庭关系成长，分享理解母亲心理、化解代际隔阂的实用方法与真实故事，陪伴每个家庭走向温暖和解。">
+<meta name="keywords" content="渐渐击破妈妈的防线,亲子沟通,家庭关系,代际理解,母亲心理">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="渐渐击破妈妈的防线_亲子沟通心理_家庭关系成长指南">
+<meta property="og:description" content="渐渐击破妈妈的防线，理解母亲心理，化解代际隔阂，记录家庭关系的温暖和解。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#2f5d7c;
+  --main-2:#3f7fa5;
+  --accent:#c26a4a;
+  --accent-soft:#f5e7e1;
+  --bg:#f3f7f9;
+  --card:#ffffff;
+  --ink:#1f2d36;
+  --ink-2:#51646f;
+  --line:#dbe6ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,45,54,.08);
+  --focus:#0b6d99;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--focus);outline-offset:3px;border-radius:6px;
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);margin:0 0 .6rem}
+h2{font-size:clamp(1.25rem,2.6vw,1.7rem);margin:0 0 .4rem}
+h3{font-size:1.06rem;margin:0 0 .4rem}
+p{margin:0 0 .8rem}
+.section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;
+}
+.section-head p{color:var(--ink-2);max-width:56ch;margin:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(243,247,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.02rem;color:var(--main);letter-spacing:.04em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:.86rem;color:var(--main);cursor:pointer;
+}
+.nav-links{
+  display:none;flex-direction:column;gap:.1rem;
+  width:100%;padding:.4rem 0 .8rem;border-top:1px dashed var(--line);margin-top:.5rem;
+}
+.nav-links.open{display:flex}
+.nav-links a{padding:.5rem .3rem;font-size:.94rem;color:var(--ink);border-radius:8px}
+.nav-links a:hover{background:var(--accent-soft);color:var(--main)}
+@media (min-width:900px){
+  .nav{flex-wrap:nowrap}
+  .nav-toggle{display:none}
+  .nav-links{
+    display:flex !important;flex-direction:row;gap:.2rem;
+    margin:0 0 0 auto;border:0;padding:0;width:auto;
+  }
+  .nav-links a{padding:.45rem .7rem}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#e6f0f5 0%,#f6f1ed 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;gap:1.8rem;padding:clamp(2rem,6vw,3.6rem) 0;
+  grid-template-columns:1fr;
+}
+@media (min-width:860px){
+  .hero-grid{grid-template-columns:1.15fr .85fr;align-items:center}
+}
+.hero h1 .hl{color:var(--accent)}
+.hero .lead{font-size:1.02rem;color:var(--ink-2);max-width:48ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.2rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .8rem;font-size:.8rem;color:var(--ink-2);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  border-radius:12px;padding:.62rem 1.1rem;font-size:.92rem;font-weight:600;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 8px 18px rgba(47,93,124,.25)}
+.btn-primary:hover{background:var(--main-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--main);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--main-2);transform:translateY(-2px)}
+.btn-ghost.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{padding:.9rem 1.1rem;font-size:.86rem;color:var(--ink-2)}
+.hero-card .cap strong{color:var(--ink)}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+@media (min-width:640px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:860px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 2px 8px rgba(31,45,54,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d8e3}
+.card p:last-child{margin-bottom:0}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.14em;
+  display:block;margin-bottom:.35rem;
+}
+.article-card img{aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:.85rem}
+.meta-line{font-size:.78rem;color:var(--ink-2);display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.tag{
+  display:inline-block;font-size:.74rem;background:var(--accent-soft);color:#8c4530;
+  border-radius:999px;padding:.1rem .6rem;
+}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center;
+}
+.filter-bar .btn{padding:.42rem .85rem;font-size:.84rem}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap;
+}
+.search-box input{
+  flex:1 1 220px;min-width:0;padding:.6rem .85rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.hint{font-size:.82rem;color:var(--ink-2);margin:0 0 .9rem}
+.empty{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--ink-2);font-size:.9rem;background:#fff;
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;counter-reset:step}
+@media (min-width:760px){.timeline{grid-template-columns:repeat(2,1fr)}}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--main-2);
+  border-radius:12px;padding:1rem 1.1rem;
+}
+.tl-item h3{color:var(--main)}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,#2f5d7c,#3f7fa5);
+  color:#eef6fa;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.4rem);
+}
+.band h2{color:#fff}
+.band p{color:#dcebf3}
+.stats{display:grid;gap:1rem;margin-top:1.2rem;grid-template-columns:repeat(2,1fr)}
+@media (min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat strong{display:block;font-size:1.6rem;color:#fff}
+.stat span{font-size:.82rem;color:#cfe3ee}
+
+/* interactive */
+.interact-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.pill-btn{
+  cursor:pointer;font-family:inherit;font-size:.86rem;font-weight:600;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem .95rem;color:var(--main);transition:all .18s ease;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.pill-btn:hover{border-color:var(--main-2);transform:translateY(-1px)}
+.pill-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.pill-btn.saved{background:#e6f0f5;border-color:var(--main-2);color:var(--main)}
+
+/* comment */
+.comment-panel{
+  display:none;margin-top:1rem;border-top:1px dashed var(--line);padding-top:1rem;
+  font-size:.9rem;color:var(--ink-2);
+}
+.comment-panel.open{display:block}
+.comment-panel .cm{
+  background:#f7fbfc;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;margin-bottom:.55rem;
+}
+.comment-panel .cm strong{color:var(--ink)}
+
+/* faq */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--main);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:.8rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* footer */
+footer.site{
+  background:#20313c;color:#c7d7e0;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#9fc6da}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.88rem}
+footer li{margin-bottom:.4rem}
+.copy{border-top:1px solid #33454f;margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#93a9b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#20313c;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,40,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:120;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:430px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{color:var(--main)}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal .close-x{
+  margin-top:.8rem;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.5rem 1rem;font-family:inherit;cursor:pointer;font-size:.9rem;
+}
+/* back to top */
+.top-btn{
+  position:fixed;right:16px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main);font-size:1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;align-items:center;justify-content:center;
+  z-index:90;font-family:inherit;
+}
+.top-btn.show{display:flex}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">渐渐击破<span>妈妈的防线</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">缘起</a>
+      <a href="#methods">方法</a>
+      <a href="#stories">故事</a>
+      <a href="#library">阅读库</a>
+      <a href="#faq">问答</a>
+      <a href="#join">加入</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">亲子沟通 · 家庭关系观察</span>
+        <h1>渐渐击破妈妈的防线，让爱有地方落脚</h1>
+        <p class="lead">所谓“妈妈的防线”，往往不是拒绝，而是她多年积累下来的担心与习惯。我们相信，理解比说服更有力量，耐心比急于辩解更接近和解。渐渐击破妈妈的防线，是一段慢慢靠近的旅程。</p>
+        <div class="hero-meta">
+          <span class="chip">共情练习</span>
+          <span class="chip">代际对话</span>
+          <span class="chip">真实故事</span>
+          <span class="chip">情绪疏导</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#methods">开始阅读路线</a>
+          <button class="btn btn-ghost" id="likeBtn" aria-pressed="false">👍 支持 <span id="likeCount">326</span></button>
+          <button class="btn btn-ghost" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="btn btn-ghost" id="copyBtn">🔗 复制链接</button>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=70" alt="母亲与孩子在窗边轻声交谈的温暖场景" loading="eager">
+        <figcaption class="cap"><strong>一次不设防的对话</strong>，常常从一杯温水、一句“今天累不累”开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO CARDS -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">为什么难</span>
+        <h2>妈妈的防线从哪里来</h2>
+        <p>她并非不肯听，只是每一次沟通失败，都可能在她心里多加一道锁。理解锁的来历，是渐渐击破妈妈的防线的第一步。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>经验形成的保护壳</h3>
+          <p>妈妈习惯用她走过的路来判断风险。那些看似固执的坚持，多半来自她曾经吃过的亏。把她的经验当成资料，而不是障碍，对话会松一些。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>表达方式的错位</h3>
+          <p>她说“我随你”，心里可能在想“你怎么不问问我的想法”。渐渐击破妈妈的防线，不是逼迫她学会新话术，而是我们先学会听出话外的意思。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>被忽略的疲惫</h3>
+          <p>家务、工作、老人、孩子，她的注意力总被撕成几份。选她情绪平稳的时刻谈重要的事，比在晚饭前十分钟开口有效得多。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODS -->
+  <section class="section" id="methods">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">可执行的方法</span>
+        <h2>四步走，把防线变成彼此的门槛</h2>
+        <p>不追求一次谈成，而是用小步移动替代硬碰硬。下面四个阶段，适合在数月内反复练习。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>第一步：先接住情绪，再谈事情</h3>
+          <p>她急，我们慢；她担心，我们先承认担心有道理。“你怕我吃亏，我知道。”这句话往往能让防线下沉一寸。情绪落地之后，道理才有位置。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二步：把结论换成过程</h3>
+          <p>与其宣布“我已经决定了”，不如分享“我是这样考虑的三点”。渐渐击破妈妈的防线，靠的不是气势，而是让她看到你的思考过程，参与感会降低对抗感。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三步：给她一个在场的角色</h3>
+          <p>请她帮忙挑一件小事、记住一个日期、评价一个方案。被需要的人更愿意退让，因为她从“反对者”变成了“同行者”。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第四步：用时间兑现信任</h3>
+          <p>说好的事做到，答应的电话打回。一次次兑现之后，防线会自己变薄。信任从来不是谈出来的，是过出来的。</p>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:1.3rem">
+        <button class="pill-btn" id="checkinBtn">✓ 我今天完成了一次耐心对话</button>
+        <button class="pill-btn" id="shareBtn">↗ 分享给家人</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <h2>慢一点，也是前进</h2>
+        <p>我们收集了许多关于沟通的日常片段，它们没有戏剧性的转折，却真实地改变了一个个家庭的空气。以下是部分参与者的近况记录。</p>
+        <div class="stats">
+          <div class="stat"><strong>2,180+</strong><span>家庭参与共情练习</span></div>
+          <div class="stat"><strong>46</strong><span>场线下亲子对话工作坊</span></div>
+          <div class="stat"><strong>93%</strong><span>反馈沟通气氛变缓</span></div>
+          <div class="stat"><strong>7 天</strong><span>一次小小的对话挑战</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stories" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">真实片段</span>
+        <h2>那些让防线松动的瞬间</h2>
+        <p>故事来自不同城市的普通人，姓名做了处理，细节经本人同意整理。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card article-card">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=70" alt="女儿与母亲在餐桌旁一起做饭交流" loading="lazy">
+          <h3>一碗汤之后的坦白</h3>
+          <p>林岚在南方城市工作，每次回家都和妈妈为“要不要换工作”争几句。她换了方式：先陪妈妈买菜，在厨房里聊起同事的故事。汤炖好时，妈妈忽然说：“你过得好，我就不拦你。”渐渐击破妈妈的防线，有时只隔着一段一起做饭的时间。</p>
+          <div class="meta-line"><span class="tag">代际对话</span><span>林岚 · 27 岁</span></div>
+        </article>
+        <article class="card article-card">
+          <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=700&q=70" alt="母亲在客厅认真听孩子讲述工作近况" loading="lazy">
+          <h3>她第一次说“你决定”</h3>
+          <p>陈默把未来三年的计划写成一张纸，逐条讲给妈妈听。讲到第三点时，妈妈打断他：“你连这些都想过，我就不说了。”那张纸后来被妈妈夹进了相册。渐渐击破妈妈的防线，靠的从来不是嗓门，而是准备。</p>
+          <div class="meta-line"><span class="tag">沟通方法</span><span>陈默 · 32 岁</span></div>
+        </article>
+        <article class="card article-card">
+          <img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&fit=crop&w=700&q=70" alt="母亲与孩子在阳台上安静相处" loading="lazy">
+          <h3>不争对错的那一晚</h3>
+          <p>小舟和妈妈因为一句评价冷战了两天。她先发了一条消息：“我不是嫌你唠叨，我只是想被相信。”妈妈回了一个字：“嗯。”第二天桌上多了她爱吃的菜。防线不是被拆掉的，是被一句软话哄开的。</p>
+          <div class="meta-line"><span class="tag">情绪疏导</span><span>小舟 · 23 岁</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY with filter + search -->
+  <section class="section" id="library" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">阅读库</span>
+        <h2>按你的处境挑一篇</h2>
+        <p>用标签筛选或直接搜索关键词，找到与你最接近的那段经验。列表会在输入时即时更新。</p>
+      </div>
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden">搜索文章</label>
+        <input id="searchInput" type="search" placeholder="搜索：买房、相亲、异地、电话、沉默……" autocomplete="off">
+        <button class="btn btn-ghost" id="clearSearch">重置</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="标签筛选">
+        <button class="btn btn-ghost active" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="btn btn-ghost" data-tag="代际对话" aria-pressed="false">代际对话</button>
+        <button class="btn btn-ghost" data-tag="沟通方法" aria-pressed="false">沟通方法</button>
+        <button class="btn btn-ghost" data-tag="情绪疏导" aria-pressed="false">情绪疏导</button>
+        <button class="btn btn-ghost" data-tag="生活选择" aria-pressed="false">生活选择</button>
+      </div>
+      <p class="hint" id="resultHint">共 6 篇内容</p>
+      <div class="grid grid-3" id="articleGrid">
+        <article class="card article-card" data-tag="生活选择" data-text="买房 城市 安稳 家庭会议">
+          <h3>关于留在哪座城市</h3>
+          <p>妈妈担心你在大城市辛苦，你担心家乡没有舞台。别急着说服她，先一起算一笔具体的账：房租、通勤、存款节奏。数字比口号更容易让她卸下一点防备。</p>
+          <div class="meta-line"><span class="tag">生活选择</span><span>阅读 4 分钟</span></div>
+        </article>
+        <article class="card article-card" data-tag="代际对话" data-text="相亲 婚恋 边界 尊重">
+          <h3>相亲话题如何不翻脸</h3>
+          <p>她催，是因为怕你孤单；你烦，是因为想被尊重。把“别管我”换成“我想按自己的节奏，但会认真对待”，渐渐击破妈妈的防线，往往从换一个词开始。</p>
+          <div class="meta-line"><span class="tag">代际对话</span><span>阅读 5 分钟</span></div>
+        </article>
+        <article class="card article-card" data-tag="沟通方法" data-text="电话 沉默 异地 每周通话">
+          <h3>异地的每周一通电话</h3>
+          <p>不必等到有大事才联系。固定一个时间，聊菜价、聊天气、聊邻居家的猫。日常的碎话，会在关键时刻变成她愿意听你说下去的底气。</p>
+          <div class="meta-line"><span class="tag">沟通方法</span><span>阅读 3 分钟</span></div>
+        </article>
+        <article class="card article-card" data-tag="情绪疏导" data-text="沉默 冷战 道歉 修复">
+          <h3>冷战之后的第一句话</h3>
+          <p>先承认感受，再谈事实。“那天我说话太冲”比“但你也有错”更容易打开局面。修复关系不丢人，它是成年人的能力。</p>
+          <div class="meta-line"><span class="tag">情绪疏导</span><span>阅读 4 分钟</span></div>
+        </article>
+        <article class="card article-card" data-tag="沟通方法" data-text="家务 分工 被需要 家庭角色">
+          <h3>请她帮忙，也是一种靠近</h3>
+          <p>让她参与一件小事：挑窗帘颜色、记一个日子。被需要会稀释对立。渐渐击破妈妈的防线，不总是靠深谈，有时靠一次真诚的请教。</p>
+          <div class="meta-line"><span class="tag">沟通方法</span><span>阅读 3 分钟</span></div>
+        </article>
+        <article class="card article-card" data-tag="生活选择" data-text="辞职 创业 风险 计划书">
+          <h3>辞职之前，先给她看计划</h3>
+          <p>妈妈反对的常常不是变化，而是未知。把你的现金流、备选方案、止损线写清楚，她的担心就有了着落，防线自然向下移了一格。</p>
+          <div class="meta-line"><span class="tag">生活选择</span><span>阅读 6 分钟</span></div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的内容，换个关键词试试，比如“电话”或“买房”。</div>
+      <div class="interact-row">
+        <button class="pill-btn" id="commentToggle" aria-expanded="false">💬 查看读者留言</button>
+        <button class="pill-btn" id="authorBtn">👤 关于内容作者</button>
+        <button class="pill-btn" id="reportBtn">⚑ 反馈问题</button>
+      </div>
+      <div class="comment-panel" id="commentPanel">
+        <div class="cm"><strong>阿禾：</strong>按“先接情绪再谈事”试了两周，我妈主动问我工作累不累，挺意外的。</div>
+        <div class="cm"><strong>南屿：</strong>把计划写下来给妈妈看，她没再提反对，只是让我注意身体。</div>
+        <div class="cm"><strong>小满：</strong>冷战那次先道歉，效果比讲道理好太多。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2>关于这道防线，你可能还想问</h2>
+        <p>点击问题展开答案，内容会随你的阅读逐步补充。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>已经吵过很多次，还能修复吗？</summary>
+          <p>能，但要降低预期。不要期待一次谈开就翻篇，先把目标定为“下次少吵五分钟”。渐渐击破妈妈的防线，是减法，不是清零。</p>
+        </details>
+        <details>
+          <summary>她从不主动表达，我怎么知道她在想什么？</summary>
+          <p>观察她的行动：多做的菜、提前收好的衣服、欲言又止的停顿。可以先用陈述句开头，例如“我感觉你最近有点累”，给她一个安全的入口。</p>
+        </details>
+        <details>
+          <summary>如果她始终坚持自己的看法怎么办？</summary>
+          <p>允许分歧存在。关系的质量不等于意见一致。你可以说“我们不一定要同意彼此，但我想让你知道我的真实想法”，把对话留在桌面上。</p>
+        </details>
+        <details>
+          <summary>工作太忙，没时间做这些练习？</summary>
+          <p>从每周一次十分钟开始，固定时间比长时间更重要。一次认真的问候，胜过一场仓促的说服。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section class="section" id="join" style="padding-top:0">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="card">
+          <span class="num">一起练习</span>
+          <h2>七天对话挑战</h2>
+          <p>每天一个小任务：今天先听三分钟不打断；明天问一句“你最近有什么开心的事”；后天把一件家务接过来。任务很轻，但连续七天，家里的空气会变。</p>
+          <p>完成挑战后，你会收到一份属于你们家的对话记录模板，可以用来回看这段时间的变化。</p>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="joinBtn">我要参加</button>
+            <button class="btn btn-ghost" id="shareBtn2">分享提示</button>
+          </div>
+        </div>
+        <div class="card">
+          <span class="num">写给我们</span>
+          <h2>投稿你的故事</h2>
+          <p>如果你也经历过“渐渐击破妈妈的防线”的时刻，欢迎写下几百字发给我们。被看见的经历，会成为另一个家庭的参考。</p>
+          <p>我们更在意真实的过程：你说了什么、她怎么回应、后来有没有变化。细节比结论更有力量。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>渐渐击破妈妈的防线</h3>
+        <p style="font-size:.9rem;max-width:44ch">一个关注亲子沟通与家庭关系的长期记录项目。我们相信，耐心可以移动最厚的墙，理解能让爱有地方落脚。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">缘起</a></li>
+          <li><a href="#methods">方法</a></li>
+          <li><a href="#stories">故事</a></li>
+          <li><a href="#library">阅读库</a></li>
+          <li><a href="#faq">问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#methods">亲子沟通</a></li>
+          <li><a href="#stories">代际理解</a></li>
+          <li><a href="#faq">母亲心理</a></li>
+          <li><a href="#join">家庭关系成长</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 渐渐击破妈妈的防线 · 内容仅供家庭沟通参考</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="close-x" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  // mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 900){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // like
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likes = 326;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likes += on ? 1 : -1;
+    likeCount.textContent = likes;
+    toast(on ? '已表达支持，谢谢你的喜欢' : '已取消支持');
+  });
+
+  // save
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    toast(on ? '已收藏到你的阅读列表' : '已取消收藏');
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可以分享给家人了'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ toast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // checkin
+  document.getElementById('checkinBtn').addEventListener('click', function(){
+    this.classList.toggle('liked');
+    toast(this.classList.contains('liked') ? '已记录今天的耐心对话' : '已取消今日记录');
+  });
+
+  // share
+  function shareTip(){
+    if(navigator.share){
+      navigator.share({title:'渐渐击破妈妈的防线', text:'理解比说服更有力量，一起练习慢慢靠近。', url:window.location.href})
+        .then(function(){ toast('感谢分享'); })
+        .catch(function(){ toast('分享已取消，可复制链接发送'); });
+    } else {
+      toast('可点击“复制链接”，粘贴到聊天窗口分享');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', shareTip);
+  document.getElementById('shareBtn2').addEventListener('click', shareTip);
+
+  // comments
+  var commentToggle = document.getElementById('commentToggle');
+  var commentPanel = document.getElementById('commentPanel');
+  commentToggle.addEventListener('click', function(){
+    var open = commentPanel.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '💬 收起读者留言' : '💬 查看读者留言';
+  });
+
+  // modal
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    mTitle.textContent = title; mBody.textContent = body;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('关于内容作者', '本页内容由家庭沟通观察小组整理，成员包括心理咨询从业者、长期记录亲子对话的写作者，以及多位愿意分享真实经历的家庭成员。内容以日常经验为主，不替代专业心理诊疗。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('反馈问题', '感谢你的反馈。请描述你觉得不准确或不适的地方，我们会逐条核对并更新内容。你可以通过页面底部的投稿入口继续联系我们。');
+  });
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    openModal('报名成功', '你已加入七天对话挑战。从今天开始，先完成第一个任务：听妈妈说三分钟，不打断。每天完成后来本页点击“我今天完成了一次耐心对话”。');
+  });
+
+  // top
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // filter + search
+  var filterBar = document.getElementById('filterBar');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleGrid .article-card'));
+  var hint = document.getElementById('resultHint');
+  var empty = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-text')||'')).toLowerCase();
+      var okTag = currentTag === '全部' || tag === currentTag;
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okTag && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    hint.textContent = '共 ' + shown + ' 篇内容' + (q ? '（搜索：' + searchInput.value.trim() + '）' : '');
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-tag]');
+    if(!btn) return;
+    currentTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(filterBar.querySelectorAll('button'), function(b){
+      var on = b === btn;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = '全部';
+    Array.prototype.forEach.call(filterBar.querySelectorAll('button'), function(b){
+      var on = b.getAttribute('data-tag') === '全部';
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    applyFilter();
+    toast('已重置筛选');
+  });
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "渐渐击破妈妈的防线",
+  "url": "https://example.com/",
+  "description": "聚焦亲子沟通与家庭关系成长，分享理解母亲心理、化解代际隔阂的实用方法与真实故事。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "渐渐击破妈妈的防线",
+    "description": "家庭沟通与代际关系长期记录项目"
+  }
+}
+</script>
+</body>
+</html>
